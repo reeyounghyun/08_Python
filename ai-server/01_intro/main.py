@@ -21,4 +21,3 @@ app = FastAPI()
 @app.get("/") # path parameter : 경로 변수 # query parameter : ?name=beat  # request body 안에 
 async def root():
     return {"message" :" Hello worid"}
-
