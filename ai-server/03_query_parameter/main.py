@@ -7,7 +7,7 @@ async def root():
     return {"message" :"안녕하세요"}
 
 # 쿼리파라미터 : url 뒤에 key-value 쌍으로 들어가는 파라미터 이다.
-# 쿼리 파라미터 : 키워드로 찾아서 넣어주기떄뭉네 순서는 상괍없음
+# - 키워드로 찾아서 넣어주기 때문에 순서는 상괍없음
 @app.get("/teachers/") 
 async def print_teacher_num(num: int, name: str = "default"):
     return {"num" : num, "name" : name}
