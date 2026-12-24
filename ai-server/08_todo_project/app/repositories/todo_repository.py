@@ -15,4 +15,13 @@ class TodoRepository:
 
         if completed is not None:
             result = [todo for todo in result if todo.completed == completed]
+
         return result
+
+    #단건조회
+    def find_by_id(self, todo_id: int) -> Todo | None:
+        for todo in self.todos:
+            if todo.id == todo_id:
+                return todo
+        return None
+     
