@@ -21,7 +21,6 @@ todos: list[Todo] = [
     Todo(id=next(id_generator), task="Todo API 목록 만들기 실습"),
 ]
 
-
 # todo를 찾거나 없으면 404
 def get_todo_or_404(todo_id: int) -> Todo:
     for todo in todos:
