@@ -19,7 +19,7 @@ class TodoNotFoundError(AppError):
 
 
 # 공통 예외처리 (Spring의 ControllerAdvice 같은 역할)
-# AppError를 상속한 예외가 발생하면 가은 형식으로 처리 할 수 있다.
+# AppError를 상속한 예외가 발생하면 같은 형식으로 처리 할 수 있다.
 def register_exception_handlers(app: FastAPI) -> None:
 
   @app.exception_handler(AppError)
