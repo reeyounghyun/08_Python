@@ -4,7 +4,7 @@ from routers import student_router, teacher_router
 
 app = FastAPI()
 
-#Router
+# Router
 # - API 핸들러의 모듈화
 # - 재사용성이 높아진다.
 # - 네임스페이스 관리
